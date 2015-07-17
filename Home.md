@@ -1,1 +1,1 @@
-Welcome to the survtower wiki!
+# What is Survtower?
