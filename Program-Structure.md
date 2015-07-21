@@ -1,0 +1,1 @@
+![Basic structure of the program](https://raw.githubusercontent.com/dannkhoma/wikiPics/master/progrmStructure1.jpg)
